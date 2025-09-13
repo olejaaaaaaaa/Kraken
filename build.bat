@@ -1,0 +1,1 @@
+cmake -G "Ninja" -DCMAKE_MAKE_PROGRAM="C:/Users/Oleja/Desktop/Kraken/sdk/ninja/ninja.exe" -B build .
